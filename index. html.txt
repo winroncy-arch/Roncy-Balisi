@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Philippine Pledges</title>
+  <title>Welcome - Roncy Balisi</title>
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&display=swap');
 
@@ -25,7 +25,7 @@
       padding: 40px;
       border-radius: 16px;
       box-shadow: 0 8px 20px rgba(0,0,0,0.5);
-      max-width: 700px;
+      max-width: 600px;
       animation: fadeIn 2s ease-in-out;
     }
 
@@ -36,8 +36,8 @@
     }
 
     h1 {
-      font-size: 36px;
-      margin-bottom: 30px;
+      font-size: 32px;
+      margin-bottom: 20px;
       color: #FFD700;
       text-shadow: 2px 2px 5px rgba(0,0,0,0.6);
     }
@@ -50,20 +50,19 @@
 
     .menu a {
       display: block;
-      padding: 12px;
-      background: #FFD700;
-      color: #000;
-      text-decoration: none;
-      font-size: 20px;
+      padding: 14px;
+      font-size: 18px;
       font-weight: bold;
-      border-radius: 8px;
+      text-decoration: none;
+      color: #fff;
+      background: #0038A8;
+      border-radius: 10px;
       transition: 0.3s;
-      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
     }
 
     .menu a:hover {
-      background: #fff;
-      color: #CE1126;
+      background: #FFD700;
+      color: #000;
       transform: scale(1.05);
     }
 
@@ -73,13 +72,12 @@
       color: #ddd;
     }
 
-    /* Animation for smooth fade-in */
+    /* Animations */
     @keyframes fadeIn {
       from { opacity: 0; transform: translateY(20px); }
       to { opacity: 1; transform: translateY(0); }
     }
 
-    /* Flag float animation */
     @keyframes float {
       0%, 100% { transform: translateY(0); }
       50% { transform: translateY(-10px); }
@@ -91,14 +89,15 @@
     <img src="https://upload.wikimedia.org/wikipedia/commons/9/99/Flag_of_the_Philippines.svg" 
          alt="Philippine Flag" class="flag">
 
-    <h1>PHILIPPINE PLEDGES</h1>
+    <h1>Welcome to My Site</h1>
+
     <div class="menu">
-      <a href="core-values.html">Core Values</a>
-      <a href="panatang-makabayan.html">Panatang Makabayan</a>
-      <a href="panunumpa-sa-watawat.html">Panunumpa sa Watawat</a>
+      <a href="Core Values.html"> Core Values</a>
+      <a href="Panatang Makabayan.html"> Panatang Makabayan</a>
+      <a href="Panunumpa sa Watawat.html"> Panunumpa sa Watawat</a>
     </div>
 
-    <footer>🇵🇭 Isang Bansa • Isang Watawat • Isang Panata</footer>
+    <footer>🇵🇭 Built with love for the Philippines</footer>
   </div>
 </body>
 </html>
